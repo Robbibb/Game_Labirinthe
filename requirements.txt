@@ -1,0 +1,7 @@
+# Dépendances pour le Jeu de Labyrinthe
+
+# Tkinter est inclus avec Python (pas besoin d'installation)
+# Ce fichier est là pour la compatibilité avec les outils standards Python
+
+# Pour créer des exécutables standalone (optionnel)
+pyinstaller>=5.0
